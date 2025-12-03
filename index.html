@@ -1,0 +1,20 @@
+<!-- app/templates/index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>News Summarizer</title>
+</head>
+<body>
+    <h2>News Summarizer</h2>
+    <form action="/summarize" method="post">
+        <input type="text" name="url" placeholder="Paste news URL here" style="width: 300px;">
+        <button type="submit">Summarize</button>
+    </form>
+
+    {% if summary %}
+    <h3>Summary:</h3>
+    <p>{{ summary }}</p>
+    {% endif %}
+</body>
+</html>
